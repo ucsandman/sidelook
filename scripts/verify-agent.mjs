@@ -57,6 +57,8 @@ function createFakeRuntime() {
     const refund = e.run.effects.find(f => f.tool === 'stripe.refund_payment');
     await wait(60);if(e.cancelled) return;
     appendEvent(e.run,{kind:'write',app:'stripe',status:'ok',label:'Stripe refund created',detail:'Refund re_demo1 for $485.00.',effectId:refund.effectId,evidence:{refundId:'re_demo1'}});
+    // The same path the engine takes (lib/agent/lifecycle.mjs): the claimed refund is sent, then its receipt arrives.
+    updateEffect(e.run,refund.effectId,{status:'executing',attempts:1});
     updateEffect(e.run,refund.effectId,{status:'executed',attempts:1,receipt:{id:'re_demo1',at:new Date().toISOString(),raw:{}}});notify(e);await wait(60);if(e.cancelled) return;
     appendEvent(e.run,{kind:'verify',app:'stripe',status:'verified',label:'Stripe refund verified',detail:'Refund status succeeded.',effectId:refund.effectId,evidence:{refundId:'re_demo1',status:'succeeded'}});
     updateEffect(e.run,refund.effectId,{status:'verified',verification:{at:new Date().toISOString(),verified:true,detail:'Refund status succeeded.'}});notify(e);await wait(60);if(e.cancelled) return;
@@ -101,7 +103,10 @@ function createFakeRuntime() {
 
     const hubspot = planEffect(e.run,{tool:'hubspot.update_customer',app:'hubspot',opKey:'update:contact_recover'});
     appendEvent(e.run,{kind:'write',app:'hubspot',status:'failed',label:'HubSpot update failed',detail:'HubSpot returned a server error before sending.',effectId:hubspot.effectId});
-    updateEffect(e.run,hubspot.effectId,{status:'failed',attempts:1,error:{code:'SERVER',message:'HubSpot returned a server error.'}});notify(e);await wait(40);if(e.cancelled) return;
+    // As the engine does (effects.mjs performAndVerify): the claimed update is sending when it fails, and an attempt about to be
+    // retried is never durably 'failed' (lib/agent/lifecycle.mjs has no failed -> executed edge), so it stays executing with the error.
+    updateEffect(e.run,hubspot.effectId,{status:'claimed'});
+    updateEffect(e.run,hubspot.effectId,{status:'executing',attempts:1,error:{code:'SERVER',message:'HubSpot returned a server error.'}});notify(e);await wait(40);if(e.cancelled) return;
 
     transition(e.run,'recovering','Recovering from a HubSpot failure.');
     // Labels and kinds copied from effects.mjs's own checkingLabel()/sweepPrior() (docs/AGENT_SELF_HEALING.md §7) so the

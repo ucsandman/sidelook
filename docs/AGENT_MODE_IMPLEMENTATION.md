@@ -130,6 +130,8 @@ Effect = {
 }
 ```
 
+`lib/agent/lifecycle.mjs` `EFFECT_TRANSITIONS` is the only table of effect edges: planned -> pending_approval | claimed | blocked | verified | failed | uncertain | executed; pending_approval -> claimed | rejected | expired | blocked | uncertain; claimed -> executing | uncertain; executing -> executing | executed | uncertain | failed; uncertain -> uncertain | executing | executed | failed | verified; executed -> executed | verified; verified, failed, blocked, rejected and expired are final. `updateEffect` refuses any other edge before it writes anything, with `IllegalEffectTransition` `{ code: 'ILLEGAL_EFFECT_TRANSITION', effectId, current, requested, allowed }`; the loop hands those fields to the model as a failed observation. A terminal run never holds `pending_approval`: a write still waiting on its approval when the run ends (a Stop after the approval and before the claim) ends `expired` with `CANCELLED`, and nothing ran. Every snapshot (get, watch, create, answer, approve, reject, cancel, continue) adds `label` (the panel's word for the status) and `allowedNext` to each effect; neither is stored.
+
 Approval:
 
 ```js

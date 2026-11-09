@@ -6,7 +6,6 @@ import {gate,record,MODEL_LABEL} from './harness.js';
 const TERMINAL=['completed','partial','blocked','cancelled','failed','uncertain'];
 const GLYPH={ok:'✓',verified:'✓',started:'●',pending:'●',blocked:'✗',rejected:'✗',failed:'✗',unverified:'○',uncertain:'○',info:'·'};
 const HEALTH_APPS=[['slack','Slack'],['stripe','Stripe'],['hubspot','HubSpot'],['gmail','Gmail'],['dashclaw','DashClaw']];
-const VERDICT={claimed:'authorized, not sent',pending_approval:'waiting for approval',executing:'sending',uncertain:'state uncertain'};
 const RECONNECT_DELAYS=[1000,2000,4000,8000],RECONNECT_MAX_TRIES=10,SILENCE_MS=25000,POLL_MS=1500;
 const plural=(n,word)=>`${n} ${word}${n===1?'':'s'}`;
 
@@ -175,13 +174,11 @@ export function initAgent({api,getSelection,getState,onState}) {
     finally {answering=false;controls();}
   }
 
-  // A verdict word per effect, derived from status (attempts never turns into a claim of its own: a precondition
-  // satisfied with 0 attempts never says "attempted"). claimed is authorized but not yet sent, pending_approval is
-  // waiting on a person, executing is sending, an executed write with a failed verification is unavailable, any other
-  // executed write reads "not verified" until a later read proves it, and the rest of the status names double as words.
+  // A verdict word per effect. The runtime owns the words: every snapshot carries effect.label from the effect lifecycle
+  // table (lib/agent/lifecycle.mjs), so this screen never keeps a second copy that could drift. A run that somehow
+  // arrives without a label shows the bare status, never a guess.
   function verdictWord(effect) {
-    if(effect.status==='executed') return effect.verification && effect.verification.verified===false?'verification unavailable':'executed, not verified';
-    return VERDICT[effect.status] || effect.status;
+    return effect.label || effect.status;
   }
   function effectRow(effect) {
     const li=document.createElement('li');

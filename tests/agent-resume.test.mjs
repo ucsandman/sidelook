@@ -14,8 +14,12 @@ import {IncidentStore} from '../lib/agent/incidents.mjs';
 // --- planResume ------------------------------------------------------------------------------------------------------
 test('planResume maps every effect status to keep, verify, reconcile or expire per the contract table, and finds earliestUnverified',()=>{
   const run=createRun({goal:'Test planResume mapping.',model:'astra',effort:'low'});
+  // Seeds walk a legal edge of the effect lifecycle (lib/agent/lifecycle.mjs): rejected and expired come from
+  // pending_approval, executing from claimed; every other status is one edge from planned.
+  const via={rejected:'pending_approval',expired:'pending_approval',executing:'claimed'};
   const make=(status,extra={})=>{
     const effect=planEffect(run,{tool:'stripe.refund_payment',app:'stripe',opKey:`refund:${run.effects.length}`});
+    if(via[status]) updateEffect(run,effect.effectId,{status:via[status]});
     updateEffect(run,effect.effectId,{status,...extra});
     return effect;
   };

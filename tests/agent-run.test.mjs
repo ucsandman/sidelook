@@ -68,6 +68,8 @@ test('effect lifecycle: plan, update, finishedAt only on a settled status, findE
   updateEffect(run,effect.effectId,{status:'claimed',attemptId:'att_1'});
   assert.equal(updateEffect(run,effect.effectId,{}).finishedAt,null,'claimed is not a settled status');
   assert.equal(priorEffect(run,'stripe.refund_payment','refund:pi_1').effectId,effect.effectId);
+  // Seed along the effect lifecycle (lib/agent/lifecycle.mjs): a claimed write is sent and accepted before it can verify.
+  updateEffect(run,effect.effectId,{status:'executing'});updateEffect(run,effect.effectId,{status:'executed'});
   updateEffect(run,effect.effectId,{status:'verified',receipt:{id:'re_1',at:new Date().toISOString(),raw:{}}});
   assert.ok(updateEffect(run,effect.effectId,{}).finishedAt,'verified sets finishedAt');
   assert.throws(()=>updateEffect(run,'missing',{status:'verified'}),/Unknown effect/);
