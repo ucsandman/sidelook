@@ -1,13 +1,37 @@
 <div align="center">
   <img src="public/mark.svg" width="72" height="72" alt="Sidelook">
   <h1>sidelook</h1>
-  <p><strong>A desktop companion for Windows that runs on the ChatGPT or Claude subscription you already pay for, or on a local model in LM Studio or Ollama.</strong></p>
+  <p><strong>A Windows companion that can take a refund request from Slack through Stripe, HubSpot and Gmail.</strong></p>
   <p>a <a href="https://practicalsystems.io">Practical Systems</a> product</p>
   <p><a href="https://github.com/ucsandman/sidelook/actions/workflows/ci.yml"><img src="https://github.com/ucsandman/sidelook/actions/workflows/ci.yml/badge.svg" alt="Windows and Linux checks"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2DD4A8" alt="MIT license"></a> <a href="https://github.com/ucsandman/sidelook/releases/latest"><img src="https://img.shields.io/github/v/release/ucsandman/sidelook" alt="Latest release"></a></p>
   <p><a href="https://sidelook.practicalsystems.io/">Website</a> · <a href="https://github.com/ucsandman/sidelook/releases/download/v0.18.0/Sidelook-0.18.0-Windows-x64.exe">Download for Windows</a> · <a href="#getting-started">Get started</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 </div>
 
-Sidelook sits in the corner of your screen. Hit **Ctrl+Shift+Space** and a small panel opens already knowing which window you were in, with three questions written for it. Pick one, look at the screenshot it took, press **Send with screenshot**. The panel is only as tall as what is in it and grows as you talk. Or hand it something bigger: turn a sketch into a working prototype in the studio, or let it drive a Windows app one approved click at a time. Pick any model in the catalog, OpenAI through ChatGPT, Anthropic through Claude, or a local model in LM Studio or Ollama, go. No API key, nothing metered.
+## From a request to a verified refund
+
+Open **Settings → Agent mode**. Sidelook finds the Slack request and matches the customer
+and payment in Stripe. It can issue the refund, update the HubSpot record and send
+confirmation through Gmail.
+
+**Before each write**, DashClaw allows it, blocks it or holds it for a person. On a hold,
+review the customer, amount, evidence and policy reason, then choose **Approve** or **Reject**.
+**After a write**, Sidelook reads the result back from the app. The [run summary](#agent-mode)
+separates verified changes from unresolved work.
+
+**Try it without connecting accounts.** With Node.js 24+ installed, run these commands from a checkout.
+
+```sh
+npm ci
+npm run eval:agent
+```
+
+This runs a scripted model against fake providers and a local DashClaw stand-in. No money moves.
+To explore the UI, run `npm start` and open [the local app](http://127.0.0.1:4317).
+[Windows setup](#getting-started) and [source setup](#run-from-source) cover the companion and model options.
+Live workflows need connected services. Use test accounts for a walkthrough.
+
+Press **Ctrl+Shift+Space** in the Windows companion to ask about the current window.
+Review the capture before you send it. You can use a supported subscription or a local model in LM Studio or Ollama.
 
 It's experimental and built around how I work. Anthropic models can burn paid Claude usage credits. What your account can reach is up to your plan. The website is a walkthrough, the app is where the sign-in and generation actually happen.
 
