@@ -32,6 +32,7 @@
     "verify:states": "node scripts/verify-states.mjs",
     "verify:mark": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/verify-mark.ps1",
     "eval:agent": "node eval/run.mjs",
+    "demo:agent": "node scripts/portfolio-demo.mjs",
     "verify:agent": "node scripts/verify-agent.mjs",
     "agent:health": "node scripts/agent-health.mjs",
     "agent:seed": "node scripts/agent-seed.mjs",
