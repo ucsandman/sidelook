@@ -1,28 +1,164 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-09-14T06:34:50.659Z",
-  "lastIntakeAt": "2026-09-14T06:34:50.658Z",
+  "updatedAt": "2026-12-09T06:34:25.629Z",
+  "lastIntakeAt": "2026-12-09T06:34:25.629Z",
   "loops": [
     {
-      "learnRunId": "learn_20260912T063002Z_b639",
-      "at": "2026-09-12T06:34:29.234Z",
-      "incumbentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
+      "learnRunId": "learn_20261120T063001Z_f001",
+      "at": "2026-11-20T06:34:32.616Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
       "candidates": 2,
       "promoted": 0,
       "rejected": 2
     },
     {
-      "learnRunId": "learn_20260913T063002Z_0bc9",
-      "at": "2026-09-13T06:34:31.112Z",
-      "incumbentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
+      "learnRunId": "learn_20261121T063001Z_8995",
+      "at": "2026-11-21T06:34:51.583Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
       "candidates": 2,
       "promoted": 0,
       "rejected": 2
     },
     {
-      "learnRunId": "learn_20260914T063001Z_880d",
-      "at": "2026-09-14T06:34:50.658Z",
-      "incumbentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
+      "learnRunId": "learn_20261122T063001Z_6a42",
+      "at": "2026-11-22T06:34:49.136Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 2
+    },
+    {
+      "learnRunId": "learn_20261123T063001Z_533d",
+      "at": "2026-11-23T06:34:44.775Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 2
+    },
+    {
+      "learnRunId": "learn_20261124T063001Z_d7cc",
+      "at": "2026-11-24T06:35:38.771Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 2
+    },
+    {
+      "learnRunId": "learn_20261125T063001Z_e3d5",
+      "at": "2026-11-25T06:34:08.972Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 1
+    },
+    {
+      "learnRunId": "learn_20261126T063002Z_a5d9",
+      "at": "2026-11-26T06:34:56.282Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 2
+    },
+    {
+      "learnRunId": "learn_20261127T063001Z_447e",
+      "at": "2026-11-27T06:34:05.599Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 1
+    },
+    {
+      "learnRunId": "learn_20261128T063001Z_e70c",
+      "at": "2026-11-28T06:33:24.791Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 1
+    },
+    {
+      "learnRunId": "learn_20261129T063001Z_6947",
+      "at": "2026-11-29T06:33:41.394Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 1
+    },
+    {
+      "learnRunId": "learn_20261130T063001Z_f077",
+      "at": "2026-11-30T06:32:09.830Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 0
+    },
+    {
+      "learnRunId": "learn_20261201T063001Z_379e",
+      "at": "2026-12-01T06:33:20.021Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 1
+    },
+    {
+      "learnRunId": "learn_20261202T063001Z_afb4",
+      "at": "2026-12-02T06:34:31.054Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 2
+    },
+    {
+      "learnRunId": "learn_20261203T063001Z_3e28",
+      "at": "2026-12-03T06:32:21.820Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 0
+    },
+    {
+      "learnRunId": "learn_20261204T063001Z_e774",
+      "at": "2026-12-04T06:34:43.792Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 2
+    },
+    {
+      "learnRunId": "learn_20261205T063001Z_8a29",
+      "at": "2026-12-05T06:32:42.424Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 0
+    },
+    {
+      "learnRunId": "learn_20261206T063001Z_560a",
+      "at": "2026-12-06T06:33:52.508Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 1
+    },
+    {
+      "learnRunId": "learn_20261207T063001Z_94b1",
+      "at": "2026-12-07T06:34:51.487Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 2
+    },
+    {
+      "learnRunId": "learn_20261208T063001Z_01ea",
+      "at": "2026-12-08T06:33:18.634Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "candidates": 2,
+      "promoted": 0,
+      "rejected": 1
+    },
+    {
+      "learnRunId": "learn_20261209T063001Z_018a",
+      "at": "2026-12-09T06:34:25.629Z",
+      "incumbentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
       "candidates": 2,
       "promoted": 0,
       "rejected": 2
@@ -33,122 +169,483 @@
   "recoveryStrategies": [],
   "rejectedStrategies": [
     {
-      "hypothesisKey": "run-telemetry-gap",
-      "summary": "mechanism: add an explicit run-finalization telemetry emission hook that writes a status record on every run exit path (success, error, timeout), independent of any downstream aggregation logic.",
-      "reason": "no_measurable_improvement",
-      "candidateId": "cand_835a1476820a",
-      "evaluationId": "eval_452e44710d7e",
-      "learnRunId": "learn_20260912T063002Z_b639",
-      "at": "2026-09-12T06:34:29.234Z"
+      "hypothesisKey": "corpus-eval-minimum-run-gate",
+      "summary": "mechanism: change the corpus evaluation step so that when devCount=0 or holdoutCount=0 it emits an explicit skipped-for-insufficient-data status code in place of null, rather than leaving the pass-rate field null, so this analyst can distin",
+      "reason": "required_tests_failed",
+      "candidateId": "cand_c6f7d7225049",
+      "evaluationId": "eval_aa3ce34cacc7",
+      "learnRunId": "learn_20261106T063001Z_ee90",
+      "at": "2026-11-06T06:33:26.287Z"
     },
     {
-      "hypothesisKey": "incident-classification-silent-drop",
-      "summary": "mechanism: inject a synthetic canary incident (a deliberately triggered, tagged failure) at loop start and verify it appears in incidents.byClass and attribution buckets by loop end.",
+      "hypothesisKey": "last-nonempty-payload-staleness-duration",
+      "summary": "mechanism: track and report the wall-clock duration since the evidence source last returned a non-empty payload as a single staleness-duration metric surfaced alongside the stats block, without altering fetch or retry behavior.",
       "reason": "no_measurable_improvement",
-      "candidateId": "cand_b3ecac3c5e9f",
-      "evaluationId": "eval_521ed8acbe17",
-      "learnRunId": "learn_20260912T063002Z_b639",
-      "at": "2026-09-12T06:34:29.234Z"
+      "candidateId": "cand_43093298f5b4",
+      "evaluationId": "eval_79b420f99af6",
+      "learnRunId": "learn_20261107T063001Z_6a46",
+      "at": "2026-11-07T06:33:26.526Z"
     },
     {
-      "hypothesisKey": "corpus-baseline-missing",
-      "summary": "mechanism: schedule a standalone corpus evaluation pass (dev + holdout sets) that runs independently of production traffic and writes pass rates directly into the same evidence store this retrospective reads from, with a completion timestam",
+      "hypothesisKey": "cycle-output-confidence-tag",
+      "summary": "mechanism: when runs.total=0 for the cycle, attach an explicit confidence marker (e.g., 'unconfirmed-no-evidence') to each emitted lesson so downstream memory consolidation can separate evidence-backed lessons from structural observations a",
       "reason": "no_measurable_improvement",
-      "candidateId": "cand_c98b0256d7fa",
-      "evaluationId": "eval_0f13781f72ac",
-      "learnRunId": "learn_20260913T063002Z_0bc9",
-      "at": "2026-09-13T06:34:31.113Z"
+      "candidateId": "cand_ca695250c3cd",
+      "evaluationId": "eval_e3715c4d743b",
+      "learnRunId": "learn_20261108T063001Z_1fd8",
+      "at": "2026-11-08T06:33:39.038Z"
     },
     {
-      "hypothesisKey": "degenerate-evidence-breaker",
-      "summary": "mechanism: add a pre-analysis gate that compares this loop's runs.total against the prior loop's runs.total; if the current total is 0 while the prior loop was nonzero, halt the retrospective and emit a distinct governance alert instead of ",
+      "hypothesisKey": "consolidated-postmortem-report-handoff",
+      "summary": "mechanism: compile the full set of 38 rejected hypotheses, grouped by which evidence field each one examined (runs, incidents, corpus, planner, medians), into a single structured handoff artifact and stop generating new per-cycle technical ",
       "reason": "no_measurable_improvement",
-      "candidateId": "cand_589f577fbd78",
-      "evaluationId": "eval_a896fde1bf70",
-      "learnRunId": "learn_20260913T063002Z_0bc9",
-      "at": "2026-09-13T06:34:31.113Z"
+      "candidateId": "cand_e155a70cbf4f",
+      "evaluationId": "eval_7dcaaea729cc",
+      "learnRunId": "learn_20261109T063001Z_5e72",
+      "at": "2026-11-09T06:34:52.864Z"
     },
     {
-      "hypothesisKey": "aggregation-readpath-heartbeat",
-      "summary": "mechanism: instrument the evidence aggregation query itself with a heartbeat counter that increments on every successful read against the runs/incidents backing store, exposed as a metric independent of run or incident outcomes.",
+      "hypothesisKey": "evidence-fetch-tenant-scope-id-audit",
+      "summary": "mechanism: log the tenant/workspace scope identifier embedded in the outbound evidence request at fetch time and cross-check it against the analyst's assigned scope identifier, surfacing a mismatch flag distinct from the already-rejected en",
       "reason": "no_measurable_improvement",
-      "candidateId": "cand_dfdabae47d35",
-      "evaluationId": "eval_79f84742dcb6",
-      "learnRunId": "learn_20260914T063001Z_880d",
-      "at": "2026-09-14T06:34:50.659Z"
+      "candidateId": "cand_8abdefa7f609",
+      "evaluationId": "eval_5840e7fb9b65",
+      "learnRunId": "learn_20261109T063001Z_5e72",
+      "at": "2026-11-09T06:34:52.864Z"
     },
     {
-      "hypothesisKey": "orchestration-log-reconciliation",
-      "summary": "mechanism: at loop start, reconcile the evidence store's runs.total count against a count pulled from the underlying orchestration/scheduler logs for the same time window, and flag a mismatch as a distinct reconciliation incident before ana",
+      "hypothesisKey": "cross-cycle-payload-hash-comparison",
+      "summary": "mechanism: compute a hash of the raw empty stats payload at fetch time each cycle and log whether the hash is identical to the previous cycle's hash, surfacing a distinct 'repeated-identical-payload' flag.",
       "reason": "no_measurable_improvement",
-      "candidateId": "cand_2112e380758b",
-      "evaluationId": "eval_c021e2162287",
-      "learnRunId": "learn_20260914T063001Z_880d",
-      "at": "2026-09-14T06:34:50.659Z"
+      "candidateId": "cand_c7a8231384bc",
+      "evaluationId": "eval_2622ebb17cd8",
+      "learnRunId": "learn_20261112T063001Z_da00",
+      "at": "2026-11-12T06:33:55.594Z"
+    },
+    {
+      "hypothesisKey": "adapter-response-header-prebody-inspection",
+      "summary": "mechanism: capture and log the raw HTTP response headers (content-length, transfer-encoding, cache-control) at the adapter layer before JSON parsing, so a zero content-length can be distinguished from a non-zero content-length that decodes ",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_7cc2b65bab05",
+      "evaluationId": "eval_8284e102ab6c",
+      "learnRunId": "learn_20261114T063001Z_b75e",
+      "at": "2026-11-14T06:33:45.650Z"
+    },
+    {
+      "hypothesisKey": "analyst-report-suppression-breaker",
+      "summary": "mechanism: after N consecutive cycles where runs.total=0 AND incidents.total=0 AND unknownFailureClassCount=0, change the analyst's own output contract to emit a single short 'evidence pipeline dormant' status instead of generating new fals",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_9020c55bcc52",
+      "evaluationId": "eval_e01c037f0b5d",
+      "learnRunId": "learn_20261116T063001Z_580b",
+      "at": "2026-11-16T06:33:44.692Z"
+    },
+    {
+      "hypothesisKey": "loop-suspension-formal-governance-state",
+      "summary": "mechanism: formally suspend new hypothesis generation for this loop, write a governance state transition record 'suspended-pending-upstream-fix', and set an explicit resume condition of runs.total>0 for one full cycle before the analyst emi",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_2905d4ebdb99",
+      "evaluationId": "eval_847efa5ed28c",
+      "learnRunId": "learn_20261117T063001Z_bd7b",
+      "at": "2026-11-17T06:33:19.836Z"
+    },
+    {
+      "hypothesisKey": "stats-engine-process-uptime-restart-detection",
+      "summary": "mechanism: capture the stats engine's process start-timestamp or uptime counter at each cycle fetch and compare it to the prior cycle's recorded value; log a 'likely-restart' flag when uptime is near-zero at the same time stats.total fields",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_8d67eb7613ec",
+      "evaluationId": "eval_ba079a7c8136",
+      "learnRunId": "learn_20261118T063001Z_9b11",
+      "at": "2026-11-18T06:34:59.728Z"
+    },
+    {
+      "hypothesisKey": "orchestrator-side-cycle-skip-gate",
+      "summary": "mechanism: move the empty-cycle decision upstream to the orchestrator/scheduler, which compares its own job-count or run-creation counter (independent of the stats payload) before invoking the analyst; only invoke analyst generation when th",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_4f89356f677a",
+      "evaluationId": "eval_25d2bdb54812",
+      "learnRunId": "learn_20261118T063001Z_9b11",
+      "at": "2026-11-18T06:34:59.728Z"
+    },
+    {
+      "hypothesisKey": "decoupled-synthetic-corpus-replay",
+      "summary": "mechanism: run a fixed synthetic corpus of pre-recorded dev/holdout cases through the evaluation harness on a schedule, independent of whether runs.total>0 in the live stats payload, and report its own pass rate as a separate field so evalu",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_1c82d82748be",
+      "evaluationId": "eval_1beae10994ff",
+      "learnRunId": "learn_20261119T063002Z_dac8",
+      "at": "2026-11-19T06:35:18.472Z"
+    },
+    {
+      "hypothesisKey": "dual-endpoint-parallel-fetch-comparison",
+      "summary": "mechanism: at fetch time, issue the identical stats query in parallel to two independently configured endpoint aliases (e.g., primary and a secondary/regional alias) and log whether their results diverge (one non-null vs. both null).",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_bffab13efc01",
+      "evaluationId": "eval_9eb26ab47801",
+      "learnRunId": "learn_20261119T063002Z_dac8",
+      "at": "2026-11-19T06:35:18.472Z"
+    },
+    {
+      "hypothesisKey": "endpoint-registry-decommission-crosscheck",
+      "summary": "mechanism: at fetch time, resolve the destination URL against the current service registry's canonical endpoint list and flag if the resolved destination matches a registry entry marked decommissioned or superseded, independent of any alias",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_0744a3eb3ed4",
+      "evaluationId": "eval_9cbd85022ab1",
+      "learnRunId": "learn_20261120T063001Z_f001",
+      "at": "2026-11-20T06:34:32.617Z"
+    },
+    {
+      "hypothesisKey": "dns-resolution-ip-audit",
+      "summary": "mechanism: at fetch time, resolve the stats endpoint hostname via DNS and compare the returned IP address against a known-good allowlist recorded from a prior successful cycle, logging a mismatch flag if the resolved IP differs or resolutio",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_b18c7ec484d0",
+      "evaluationId": "eval_7ef4df2e919e",
+      "learnRunId": "learn_20261120T063001Z_f001",
+      "at": "2026-11-20T06:34:32.617Z"
+    },
+    {
+      "hypothesisKey": "run-completion-stats-emission-flag",
+      "summary": "mechanism: at the moment a run transitions to a terminal state inside the run-orchestrator (not the stats-reading client), log a boolean 'stats-emitted' flag alongside the existing completion event, independently of the stats query path, so",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_c7f7c8d23cd3",
+      "evaluationId": "eval_737cca9ba4e7",
+      "learnRunId": "learn_20261121T063001Z_8995",
+      "at": "2026-11-21T06:34:51.583Z"
+    },
+    {
+      "hypothesisKey": "independent-heartbeat-channel-liveness-check",
+      "summary": "mechanism: query a separate health/heartbeat endpoint on the stats engine, distinct from the stats-query response itself, and log that liveness result as a standalone signal alongside runs.total=0, rather than deriving liveness from any fie",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_101a01f6bae2",
+      "evaluationId": "eval_61d6eddae3eb",
+      "learnRunId": "learn_20261121T063001Z_8995",
+      "at": "2026-11-21T06:34:51.583Z"
+    },
+    {
+      "hypothesisKey": "ingress-trigger-invocation-count-audit",
+      "summary": "mechanism: log a counter at the run-orchestrator's entrypoint/scheduler-trigger (the point where a new run is requested, before it starts or completes) and compare it against runs.total in the stats payload for the same window, independent ",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_87c07dee9b91",
+      "evaluationId": "eval_7a0f84f235eb",
+      "learnRunId": "learn_20261122T063001Z_6a42",
+      "at": "2026-11-22T06:34:49.137Z"
+    },
+    {
+      "hypothesisKey": "stats-engine-deployed-version-drift-check",
+      "summary": "mechanism: at fetch time, read the stats engine's reported build/version identifier (e.g., from a version field or build manifest) and compare it against the last known-good version recorded from a prior successful cycle, logging a drift fl",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_e58eeff33829",
+      "evaluationId": "eval_ee164d6b1ac2",
+      "learnRunId": "learn_20261122T063001Z_6a42",
+      "at": "2026-11-22T06:34:49.137Z"
+    },
+    {
+      "hypothesisKey": "analyst-access-scope-grant-audit",
+      "summary": "mechanism: at session start, before any fetch, query the datastore's own permission/ACL introspection endpoint for the credential in use and log the granted scope (read/none/expired-role) as a standalone signal distinct from connectivity or",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_5cf5a2920711",
+      "evaluationId": "eval_e66266881a5e",
+      "learnRunId": "learn_20261123T063001Z_533d",
+      "at": "2026-11-23T06:34:44.775Z"
+    },
+    {
+      "hypothesisKey": "stats-handoff-placeholder-default-detection",
+      "summary": "mechanism: at the orchestrator's serialization boundary where the stats object is built for analyst handoff, tag each top-level field with a provenance marker indicating whether its value was assigned from a live query result or inherited f",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_17765dcb9180",
+      "evaluationId": "eval_f0a894829434",
+      "learnRunId": "learn_20261123T063001Z_533d",
+      "at": "2026-11-23T06:34:44.775Z"
+    },
+    {
+      "hypothesisKey": "hypothesis-novelty-dedupe-gate",
+      "summary": "mechanism: before accepting a new hypothesis for this cycle, programmatically compare its stated mechanism against the full rejected-strategies list for semantic/mechanism overlap (not just name match); if no genuinely distinct mechanism is",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_6ef275b8c209",
+      "evaluationId": "eval_3ea5e5f2c6ac",
+      "learnRunId": "learn_20261124T063001Z_d7cc",
+      "at": "2026-11-24T06:35:38.772Z"
+    },
+    {
+      "hypothesisKey": "alternate-evidence-source-substitution",
+      "summary": "mechanism: for one cycle, source the runs/incidents counts from a second, architecturally unrelated system of record (e.g., a usage/billing ledger or audit-log export) rather than the stats engine, and compare the resulting counts to the st",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_960db1306811",
+      "evaluationId": "eval_f90dba325472",
+      "learnRunId": "learn_20261124T063001Z_d7cc",
+      "at": "2026-11-24T06:35:38.772Z"
+    },
+    {
+      "hypothesisKey": "request-response-timing-reconciliation",
+      "summary": "mechanism: log the request-sent timestamp, response-received timestamp, and the stats engine's own reported processing-time field (if present) for each fetch, and reconcile elapsed wall-clock time against the engine's self-reported duration",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_47baa1a5baf7",
+      "evaluationId": "eval_c618a28bb51e",
+      "learnRunId": "learn_20261125T063001Z_e3d5",
+      "at": "2026-11-25T06:34:08.973Z"
+    },
+    {
+      "hypothesisKey": "fetch-call-exception-stacktrace-capture",
+      "summary": "mechanism: wrap the stats fetch call in explicit exception/retry logging that records caught exception type, retry count, and whether a fallback empty payload was substituted, before the payload reaches the analyst.",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_48fc289700bc",
+      "evaluationId": "eval_0ce7e8b6f099",
+      "learnRunId": "learn_20261126T063002Z_a5d9",
+      "at": "2026-11-26T06:34:56.283Z"
+    },
+    {
+      "hypothesisKey": "human-acknowledgment-signoff-gate",
+      "summary": "mechanism: after N consecutive null cycles, require an explicit recorded human acknowledgment response (not an automated signal) before the loop proceeds to generate further diagnostic hypotheses.",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_4956a9dc8828",
+      "evaluationId": "eval_d590031532ed",
+      "learnRunId": "learn_20261126T063002Z_a5d9",
+      "at": "2026-11-26T06:34:56.283Z"
+    },
+    {
+      "hypothesisKey": "stats-query-window-default-widening",
+      "summary": "mechanism: issue the stats fetch once with an explicitly widened date-range and environment filter (distinct from the rejected tenant-scope-ID audit) and compare the returned run/incident counts against the default-filtered call for the sam",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_498ac17cf5cf",
+      "evaluationId": "eval_c79d00ffefba",
+      "learnRunId": "learn_20261127T063001Z_447e",
+      "at": "2026-11-27T06:34:05.600Z"
+    },
+    {
+      "hypothesisKey": "loop-cadence-exponential-backoff",
+      "summary": "mechanism: after each consecutive null-evidence cycle, exponentially increase the interval before the next full diagnostic cycle runs (e.g., skip 1, then 2, then 4 cycles), while still performing a lightweight evidence-presence check each s",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_92e48d350c89",
+      "evaluationId": "eval_ae130935f067",
+      "learnRunId": "learn_20261128T063001Z_e70c",
+      "at": "2026-11-28T06:33:24.792Z"
+    },
+    {
+      "hypothesisKey": "cycle-budget-circuit-breaker-with-mechanism-log",
+      "summary": "mechanism: track a running count of consecutive cycles where runs.total=0 and incidents.total=0 AND the proposed hypothesis targets the same zero-evidence symptom class as the prior cycle; once that count crosses a fixed threshold, halt new",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_54875f267ee7",
+      "evaluationId": "eval_0cb9f8b80c82",
+      "learnRunId": "learn_20261129T063001Z_6947",
+      "at": "2026-11-29T06:33:41.394Z"
+    },
+    {
+      "hypothesisKey": "corpus-fixture-presence-check",
+      "summary": "mechanism: verify whether dev/holdout corpus fixture files are registered and discoverable by the eval harness at all (existence/registration check), separate from running the gate itself, before any further gate-threshold or scoring change",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_de2eb00b5868",
+      "evaluationId": "eval_d6e83e3099d4",
+      "learnRunId": "learn_20261201T063001Z_379e",
+      "at": "2026-12-01T06:33:20.021Z"
+    },
+    {
+      "hypothesisKey": "null-family-diagnostic-sunset-decision",
+      "summary": "mechanism: formally mark 'null-evidence-cycle' as closed-for-adapter-layer-remediation and stop generating new adapter-side hypotheses for it; redirect all future cycle effort for this symptom toward auditing the upstream system that is sup",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_64d3ee11e222",
+      "evaluationId": "eval_fd3c02f710b8",
+      "learnRunId": "learn_20261202T063001Z_afb4",
+      "at": "2026-12-02T06:34:31.054Z"
+    },
+    {
+      "hypothesisKey": "schema-contract-validation-boundary-check",
+      "summary": "mechanism: at the analyst-handoff boundary, enforce a strict typed schema check (each top-level stat field must be number or explicit null, not missing/undefined) and emit a distinct 'schema_violation' signal separate from the existing 'evi",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_b8730625fc2c",
+      "evaluationId": "eval_f34aae3cf4e2",
+      "learnRunId": "learn_20261202T063001Z_afb4",
+      "at": "2026-12-02T06:34:31.054Z"
+    },
+    {
+      "hypothesisKey": "lessons-store-write-ack-divergence-check",
+      "summary": "mechanism: on each cycle, write a lessons-array test entry and a rejectedStrategies-array test entry in the same transaction, then independently read back each field on the next cycle and log a per-field write-ack success/failure flag, rath",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_02217bb01466",
+      "evaluationId": "eval_116aeb8bebc7",
+      "learnRunId": "learn_20261204T063001Z_e774",
+      "at": "2026-12-04T06:34:43.793Z"
+    },
+    {
+      "hypothesisKey": "shrinking-experiment-budget-governance-cap",
+      "summary": "mechanism: regardless of whether the new hypothesis targets the same or a different symptom class, cap the number of next-experiments allowed per cycle to a fixed decreasing schedule (5, 3, 1, 0) keyed to the cumulative count of no_measurab",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_6ca581bf4b21",
+      "evaluationId": "eval_a504512926ea",
+      "learnRunId": "learn_20261204T063001Z_e774",
+      "at": "2026-12-04T06:34:43.793Z"
+    },
+    {
+      "hypothesisKey": "preparse-raw-payload-length-capture",
+      "summary": "mechanism: log the raw byte length of the incoming stats payload at the point of receipt, before any JSON parsing or field extraction, and compare it against the byte length of a known-nonempty reference payload shape.",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_2871d434a403",
+      "evaluationId": "eval_58feada5ca90",
+      "learnRunId": "learn_20261206T063001Z_560a",
+      "at": "2026-12-06T06:33:52.508Z"
+    },
+    {
+      "hypothesisKey": "cross-loop-telemetry-correlation",
+      "summary": "mechanism: at analyst handoff, request a single aggregate indicator (e.g. a boolean or count) from an independent sibling loop/telemetry source that is also expected to be receiving nonzero stats this period, and log whether it too reports ",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_692a565466e3",
+      "evaluationId": "eval_dc110c924f7e",
+      "learnRunId": "learn_20261207T063001Z_94b1",
+      "at": "2026-12-07T06:34:51.488Z"
+    },
+    {
+      "hypothesisKey": "fixed-expiry-governance-pause",
+      "summary": "mechanism: issue a single governance pause on new hypothesis generation for this familyKey with an explicit calendar expiry date (e.g. resume evaluation only on or after 2027-01-07), rather than re-deciding halt/continue every cycle or leav",
+      "reason": "evaluation_incomplete",
+      "candidateId": "cand_5f7f42dcab50",
+      "evaluationId": "eval_bfb758e41d6b",
+      "learnRunId": "learn_20261207T063001Z_94b1",
+      "at": "2026-12-07T06:34:51.488Z"
+    },
+    {
+      "hypothesisKey": "governance-pause-enforcement-audit",
+      "summary": "mechanism: add a governance-layer check, run once per cycle before hypothesis drafting, that reads the stored pause record for familyKey=null-evidence-cycle and emits a boolean 'pause_active' flag plus the days remaining until 2027-01-07; i",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_0ad08c92e711",
+      "evaluationId": "eval_d710c553f58a",
+      "learnRunId": "learn_20261208T063001Z_01ea",
+      "at": "2026-12-08T06:33:18.634Z"
+    },
+    {
+      "hypothesisKey": "orchestrator-ledger-cross-tabulation",
+      "summary": "mechanism: compare this cycle's reported runs.total against an independently-maintained orchestrator run-ledger count (a counter incremented at job completion, stored outside the analyst's evidence pipeline), and log only the delta between ",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_8db5c4510991",
+      "evaluationId": "eval_4cbaaba1e5a5",
+      "learnRunId": "learn_20261209T063001Z_018a",
+      "at": "2026-12-09T06:34:25.629Z"
+    },
+    {
+      "hypothesisKey": "hypothesis-generation-hard-stop",
+      "summary": "mechanism: enforce a hard stop (not a dated pause) on generating any new hypothesis for familyKey=null-evidence-cycle until a human explicitly records a distinct new evidence field (e.g. a populated runs.total>0) in the stats payload, verif",
+      "reason": "no_measurable_improvement",
+      "candidateId": "cand_d55520376b84",
+      "evaluationId": "eval_56643a919095",
+      "learnRunId": "learn_20261209T063001Z_018a",
+      "at": "2026-12-09T06:34:25.629Z"
     }
   ],
   "unresolved": [],
   "nextExperiments": [
     {
-      "hypothesisKey": "corpus-baseline-missing",
-      "summary": "mechanism: schedule a standalone corpus evaluation pass (dev + holdout sets) that runs independently of production traffic and reports pass rates into the same evidence store this retrospective reads from.",
+      "hypothesisKey": "orchestrator-queue-depth-presence-check",
+      "summary": "mechanism: record the orchestrator's internal job-scheduler queue depth and job-dequeue timestamp for this analyst's own cycle invocations (not the stats engine's data), comparing scheduled cycle count against actually-dequeued cycle count ",
       "priority": 5,
       "provenance": {
         "runIds": [],
         "incidentIds": [],
-        "learnRunId": "learn_20260912T063002Z_b639",
+        "learnRunId": "learn_20261130T063001Z_f077",
         "source": "retro"
       }
     },
     {
-      "hypothesisKey": "aggregation-readpath-heartbeat",
-      "summary": "mechanism: instrument the evidence aggregation query itself with a heartbeat counter that increments on every successful read against the runs/incidents backing store, exposed as a metric independent of run or incident outcomes.",
+      "hypothesisKey": "null-evidence-family-diagnostic-sunset",
+      "summary": "mechanism: formally close the 'null-evidence-cycle' family to further within-loop diagnostic hypotheses, recording it as diagnostically exhausted at the analyst/adapter boundary, and restrict future cycles to only the two still-open experim",
       "priority": 5,
       "provenance": {
         "runIds": [],
         "incidentIds": [],
-        "learnRunId": "learn_20260913T063002Z_0bc9",
+        "learnRunId": "learn_20261201T063001Z_379e",
         "source": "retro"
       }
     },
     {
-      "hypothesisKey": "orchestration-log-reconciliation",
-      "summary": "mechanism: at loop start, reconcile the evidence store's runs.total count against a count pulled from the underlying orchestration/scheduler logs for the same time window, and flag a mismatch as a distinct reconciliation incident before ana",
+      "hypothesisKey": "cross-system-correlation-id-tracing",
+      "summary": "mechanism: attach a unique correlation ID to each cycle's outbound stats fetch, and request that the upstream system's own logs be queried for receipt of that same ID, enabling a direct cross-system join rather than inferring upstream state",
+      "priority": 5,
+      "provenance": {
+        "runIds": [],
+        "incidentIds": [],
+        "learnRunId": "learn_20261202T063001Z_afb4",
+        "source": "retro"
+      }
+    },
+    {
+      "hypothesisKey": "independent-manual-spot-check-single-run-id",
+      "summary": "mechanism: pick one specific, previously-known run identifier and verify its presence through a separate, narrower lookup path (single-record fetch) distinct from the aggregate stats query, to distinguish 'no runs exist' from 'aggregation i",
+      "priority": 5,
+      "provenance": {
+        "runIds": [],
+        "incidentIds": [],
+        "learnRunId": "learn_20261203T063001Z_3e28",
+        "source": "retro"
+      }
+    },
+    {
+      "hypothesisKey": "adapter-token-permission-scope-enumeration",
+      "summary": "mechanism: enumerate the adapter's current token's granted permission scopes and compare them against the specific scopes required for the runs/incidents stats endpoint, distinct from checking expiry timestamps.",
       "priority": 4,
       "provenance": {
         "runIds": [],
         "incidentIds": [],
-        "learnRunId": "learn_20260913T063002Z_0bc9",
+        "learnRunId": "learn_20261203T063001Z_3e28",
         "source": "retro"
       }
     },
     {
-      "hypothesisKey": "query-filter-audit",
-      "summary": "mechanism: log and surface the exact filter parameters (time window bounds, environment/tenant scope) used by the evidence aggregation query on each retrospective run, and diff them against the parameters used in the last loop that returned",
+      "hypothesisKey": "primary-fetch-failover-ground-truth-switch",
+      "summary": "mechanism: for exactly one full cycle, route the stats fetch to the configured secondary/backup endpoint (if one exists) as the sole source of truth for that cycle's analysis, instead of merely comparing primary and secondary in parallel as",
       "priority": 5,
       "provenance": {
         "runIds": [],
         "incidentIds": [],
-        "learnRunId": "learn_20260914T063001Z_880d",
+        "learnRunId": "learn_20261204T063001Z_e774",
         "source": "retro"
       }
     },
     {
-      "hypothesisKey": "repeated-degeneracy-escalation",
-      "summary": "mechanism: add a governance check that counts consecutive loops with runs.total=0 despite prior rejected fixes, and once the count exceeds a small threshold, halt further automated hypothesis generation for this failure family and emit a hu",
-      "priority": 4,
+      "hypothesisKey": "corpus-eval-gate-root-cause-trace",
+      "summary": "mechanism: when devCount or holdoutCount is nonzero on a future cycle, capture which named minimum-run gate check failed (count threshold, pass-rate threshold, or missing split) as a categorical label instead of a binary pass/fail, to pinpo",
+      "priority": 5,
       "provenance": {
         "runIds": [],
         "incidentIds": [],
-        "learnRunId": "learn_20260914T063001Z_880d",
+        "learnRunId": "learn_20261205T063001Z_8a29",
+        "source": "retro"
+      }
+    },
+    {
+      "hypothesisKey": "producer-internal-write-counter-audit",
+      "summary": "mechanism: read the producer system's own internal write-operation counter (independent of any API/fetch path the analyst uses) for the current reporting window and compare it against runs.total=0.",
+      "priority": 5,
+      "provenance": {
+        "runIds": [],
+        "incidentIds": [],
+        "learnRunId": "learn_20261206T063001Z_560a",
+        "source": "retro"
+      }
+    },
+    {
+      "hypothesisKey": "stats-emitter-version-echo",
+      "summary": "mechanism: require the upstream stats emitter to echo its own declared schema/version tag inside the payload, and compare that tag against the version this loop's analyst expects; flag a distinct 'version_mismatch' signal separate from 'emp",
+      "priority": 5,
+      "provenance": {
+        "runIds": [],
+        "incidentIds": [],
+        "learnRunId": "learn_20261207T063001Z_94b1",
+        "source": "retro"
+      }
+    },
+    {
+      "hypothesisKey": "stats-emission-timestamp-staleness-boundary",
+      "summary": "mechanism: at analyst handoff, record the wall-clock timestamp attached to the stats payload itself (not a derived 'staleness duration' metric as previously tried) and compare it directly against this cycle's invocation timestamp, flagging ",
+      "priority": 5,
+      "provenance": {
+        "runIds": [],
+        "incidentIds": [],
+        "learnRunId": "learn_20261209T063001Z_018a",
         "source": "retro"
       }
     }
   ],
   "trends": [
     {
-      "learnRunId": "learn_20260912T063002Z_b639",
-      "at": "2026-09-12T06:34:29.234Z",
+      "learnRunId": "learn_20261108T063001Z_1fd8",
+      "at": "2026-11-08T06:33:39.037Z",
       "metrics": {
         "scenarioPassRate": 1,
         "verifiedCompletionRate": 0.8448275862068966,
@@ -160,8 +657,8 @@
       }
     },
     {
-      "learnRunId": "learn_20260913T063002Z_0bc9",
-      "at": "2026-09-13T06:34:31.112Z",
+      "learnRunId": "learn_20261109T063001Z_5e72",
+      "at": "2026-11-09T06:34:52.863Z",
       "metrics": {
         "scenarioPassRate": 1,
         "verifiedCompletionRate": 0.8448275862068966,
@@ -173,8 +670,359 @@
       }
     },
     {
-      "learnRunId": "learn_20260914T063001Z_880d",
-      "at": "2026-09-14T06:34:50.658Z",
+      "learnRunId": "learn_20261112T063001Z_da00",
+      "at": "2026-11-12T06:33:55.594Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261113T063001Z_ba36",
+      "at": "2026-11-13T06:32:47.225Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261114T063001Z_b75e",
+      "at": "2026-11-14T06:33:45.650Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261115T063001Z_fdd7",
+      "at": "2026-11-15T06:32:14.954Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261116T063001Z_580b",
+      "at": "2026-11-16T06:33:44.691Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261117T063001Z_bd7b",
+      "at": "2026-11-17T06:33:19.835Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261118T063001Z_9b11",
+      "at": "2026-11-18T06:34:59.728Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261119T063002Z_dac8",
+      "at": "2026-11-19T06:35:18.472Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261120T063001Z_f001",
+      "at": "2026-11-20T06:34:32.616Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261121T063001Z_8995",
+      "at": "2026-11-21T06:34:51.583Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261122T063001Z_6a42",
+      "at": "2026-11-22T06:34:49.136Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261123T063001Z_533d",
+      "at": "2026-11-23T06:34:44.775Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261124T063001Z_d7cc",
+      "at": "2026-11-24T06:35:38.771Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261125T063001Z_e3d5",
+      "at": "2026-11-25T06:34:08.972Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261126T063002Z_a5d9",
+      "at": "2026-11-26T06:34:56.282Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261127T063001Z_447e",
+      "at": "2026-11-27T06:34:05.599Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261128T063001Z_e70c",
+      "at": "2026-11-28T06:33:24.791Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261129T063001Z_6947",
+      "at": "2026-11-29T06:33:41.394Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261130T063001Z_f077",
+      "at": "2026-11-30T06:32:09.830Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261201T063001Z_379e",
+      "at": "2026-12-01T06:33:20.021Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261202T063001Z_afb4",
+      "at": "2026-12-02T06:34:31.054Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261203T063001Z_3e28",
+      "at": "2026-12-03T06:32:21.820Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261204T063001Z_e774",
+      "at": "2026-12-04T06:34:43.792Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261205T063001Z_8a29",
+      "at": "2026-12-05T06:32:42.424Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261206T063001Z_560a",
+      "at": "2026-12-06T06:33:52.508Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261207T063001Z_94b1",
+      "at": "2026-12-07T06:34:51.487Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261208T063001Z_01ea",
+      "at": "2026-12-08T06:33:18.634Z",
+      "metrics": {
+        "scenarioPassRate": 1,
+        "verifiedCompletionRate": 0.8448275862068966,
+        "incorrectSuccessClaims": 0,
+        "duplicateEffects": 0,
+        "uncertainFinalStates": 0,
+        "recoveries": 7,
+        "avgToolCalls": 0
+      }
+    },
+    {
+      "learnRunId": "learn_20261209T063001Z_018a",
+      "at": "2026-12-09T06:34:25.629Z",
       "metrics": {
         "scenarioPassRate": 1,
         "verifiedCompletionRate": 0.8448275862068966,
@@ -188,117 +1036,584 @@
   ],
   "lineage": [
     {
-      "candidateId": "cand_835a1476820a",
-      "parentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
-      "hypothesisKey": "run-telemetry-gap",
-      "decision": "rejected",
-      "reason": "no_measurable_improvement",
-      "at": "2026-09-12T06:32:02.024Z"
+      "candidateId": "cand_02421259edcb",
+      "parentRevision": "484ff10cc1307ded8fd0228fefb5800f0a215d7f",
+      "hypothesisKey": "rejected-strategy-list-retention-cap",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-08T06:32:17.426Z"
     },
     {
-      "candidateId": "cand_b3ecac3c5e9f",
-      "parentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
-      "hypothesisKey": "incident-classification-silent-drop",
+      "candidateId": "cand_ca695250c3cd",
+      "parentRevision": "484ff10cc1307ded8fd0228fefb5800f0a215d7f",
+      "hypothesisKey": "cycle-output-confidence-tag",
       "decision": "rejected",
       "reason": "no_measurable_improvement",
-      "at": "2026-09-12T06:32:26.722Z"
+      "at": "2026-11-08T06:32:37.590Z"
     },
     {
-      "candidateId": "cand_c98b0256d7fa",
-      "parentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
-      "hypothesisKey": "corpus-baseline-missing",
+      "candidateId": "cand_e155a70cbf4f",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "consolidated-postmortem-report-handoff",
       "decision": "rejected",
       "reason": "no_measurable_improvement",
-      "at": "2026-09-13T06:32:13.135Z"
+      "at": "2026-11-09T06:32:25.324Z"
     },
     {
-      "candidateId": "cand_589f577fbd78",
-      "parentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
-      "hypothesisKey": "degenerate-evidence-breaker",
+      "candidateId": "cand_8abdefa7f609",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "evidence-fetch-tenant-scope-id-audit",
       "decision": "rejected",
       "reason": "no_measurable_improvement",
-      "at": "2026-09-13T06:32:30.551Z"
+      "at": "2026-11-09T06:32:46.829Z"
     },
     {
-      "candidateId": "cand_dfdabae47d35",
-      "parentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
-      "hypothesisKey": "aggregation-readpath-heartbeat",
-      "decision": "rejected",
-      "reason": "no_measurable_improvement",
-      "at": "2026-09-14T06:32:22.624Z"
+      "candidateId": "cand_8fc12ca89203",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "adapter-service-account-identity-swap",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-12T06:32:37.546Z"
     },
     {
-      "candidateId": "cand_2112e380758b",
-      "parentRevision": "0b024b93fb947cd62deef3d081677ec7f8c9eb99",
-      "hypothesisKey": "orchestration-log-reconciliation",
+      "candidateId": "cand_c7a8231384bc",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "cross-cycle-payload-hash-comparison",
       "decision": "rejected",
       "reason": "no_measurable_improvement",
-      "at": "2026-09-14T06:32:50.867Z"
+      "at": "2026-11-12T06:32:55.139Z"
+    },
+    {
+      "candidateId": "cand_b5b23577cb61",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "cycle-invocation-cooldown-governance",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-13T06:32:39.954Z"
+    },
+    {
+      "candidateId": "cand_a27711fb8ba7",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "stats-payload-reason-code-classification",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-13T06:32:47.224Z"
+    },
+    {
+      "candidateId": "cand_7cc2b65bab05",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "adapter-response-header-prebody-inspection",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-14T06:32:22.831Z"
+    },
+    {
+      "candidateId": "cand_9af3b639f008",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "structured-output-delivery-receipt-verification",
+      "decision": "invalid",
+      "reason": "commit_failed",
+      "at": "2026-11-14T06:32:43.687Z"
+    },
+    {
+      "candidateId": "cand_89831f1560dc",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "human-disposition-gate-with-timestamp",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-15T06:32:07.559Z"
+    },
+    {
+      "candidateId": "cand_73f4a3699088",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "stats-adapter-service-account-credential-swap",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-15T06:32:14.954Z"
+    },
+    {
+      "candidateId": "cand_ab6c63f3e72c",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "stats-adapter-service-account-credential-swap",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-16T06:32:25.174Z"
+    },
+    {
+      "candidateId": "cand_9020c55bcc52",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "analyst-report-suppression-breaker",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-16T06:32:44.560Z"
+    },
+    {
+      "candidateId": "cand_2905d4ebdb99",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "loop-suspension-formal-governance-state",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-17T06:32:13.489Z"
+    },
+    {
+      "candidateId": "cand_ec6a231fba19",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "manual-signoff-gate-before-next-cycle",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-17T06:32:20.194Z"
+    },
+    {
+      "candidateId": "cand_8d67eb7613ec",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "stats-engine-process-uptime-restart-detection",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-18T06:32:44.522Z"
+    },
+    {
+      "candidateId": "cand_4f89356f677a",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "orchestrator-side-cycle-skip-gate",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-18T06:32:59.842Z"
+    },
+    {
+      "candidateId": "cand_1c82d82748be",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "decoupled-synthetic-corpus-replay",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-19T06:32:54.366Z"
+    },
+    {
+      "candidateId": "cand_bffab13efc01",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "dual-endpoint-parallel-fetch-comparison",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-19T06:33:18.553Z"
+    },
+    {
+      "candidateId": "cand_0744a3eb3ed4",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "endpoint-registry-decommission-crosscheck",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-20T06:32:15.455Z"
+    },
+    {
+      "candidateId": "cand_b18c7ec484d0",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "dns-resolution-ip-audit",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-20T06:32:32.592Z"
+    },
+    {
+      "candidateId": "cand_c7f7c8d23cd3",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "run-completion-stats-emission-flag",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-21T06:32:34.830Z"
+    },
+    {
+      "candidateId": "cand_101a01f6bae2",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "independent-heartbeat-channel-liveness-check",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-21T06:32:51.754Z"
+    },
+    {
+      "candidateId": "cand_87c07dee9b91",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "ingress-trigger-invocation-count-audit",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-22T06:32:33.250Z"
+    },
+    {
+      "candidateId": "cand_e58eeff33829",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "stats-engine-deployed-version-drift-check",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-22T06:32:48.678Z"
+    },
+    {
+      "candidateId": "cand_5cf5a2920711",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "analyst-access-scope-grant-audit",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-23T06:32:19.675Z"
+    },
+    {
+      "candidateId": "cand_17765dcb9180",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "stats-handoff-placeholder-default-detection",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-23T06:32:44.935Z"
+    },
+    {
+      "candidateId": "cand_6ef275b8c209",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "hypothesis-novelty-dedupe-gate",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-24T06:33:08.309Z"
+    },
+    {
+      "candidateId": "cand_960db1306811",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "alternate-evidence-source-substitution",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-24T06:33:38.448Z"
+    },
+    {
+      "candidateId": "cand_47baa1a5baf7",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "request-response-timing-reconciliation",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-25T06:32:48.513Z"
+    },
+    {
+      "candidateId": "cand_c81c9ad00b6d",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "export-protocol-switch-probe",
+      "decision": "invalid",
+      "reason": "commit_failed",
+      "at": "2026-11-25T06:33:08.779Z"
+    },
+    {
+      "candidateId": "cand_48fc289700bc",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "fetch-call-exception-stacktrace-capture",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-26T06:32:34.772Z"
+    },
+    {
+      "candidateId": "cand_4956a9dc8828",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "human-acknowledgment-signoff-gate",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-26T06:32:53.946Z"
+    },
+    {
+      "candidateId": "cand_498ac17cf5cf",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "stats-query-window-default-widening",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-27T06:32:41.894Z"
+    },
+    {
+      "candidateId": "cand_598911eee270",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "analyst-permission-scope-coverage-check",
+      "decision": "invalid",
+      "reason": "edit_failed",
+      "at": "2026-11-27T06:33:03.774Z"
+    },
+    {
+      "candidateId": "cand_b93561280a4c",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "diagnostic-category-exhaustion-exit-criterion",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-28T06:32:06.135Z"
+    },
+    {
+      "candidateId": "cand_92e48d350c89",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "loop-cadence-exponential-backoff",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-28T06:32:23.341Z"
+    },
+    {
+      "candidateId": "cand_e9f9ed86c73c",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "required-tests-failed-gate-root-cause",
+      "decision": "invalid",
+      "reason": "commit_failed",
+      "at": "2026-11-29T06:32:19.149Z"
+    },
+    {
+      "candidateId": "cand_54875f267ee7",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "cycle-budget-circuit-breaker-with-mechanism-log",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-11-29T06:32:40.972Z"
+    },
+    {
+      "candidateId": "cand_5834ecc18b74",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "zero-evidence-dormancy-with-passive-reactivation",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-30T06:32:03.270Z"
+    },
+    {
+      "candidateId": "cand_944a894ff14d",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "corpus-eval-decoupled-primary-signal",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-11-30T06:32:09.828Z"
+    },
+    {
+      "candidateId": "cand_4044adfa8526",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "upstream-ingestion-feature-flag-audit",
+      "decision": "invalid",
+      "reason": "commit_failed",
+      "at": "2026-12-01T06:32:04.862Z"
+    },
+    {
+      "candidateId": "cand_de2eb00b5868",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "corpus-fixture-presence-check",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-01T06:32:19.390Z"
+    },
+    {
+      "candidateId": "cand_64d3ee11e222",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "null-family-diagnostic-sunset-decision",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-02T06:32:06.254Z"
+    },
+    {
+      "candidateId": "cand_b8730625fc2c",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "schema-contract-validation-boundary-check",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-02T06:32:31.052Z"
+    },
+    {
+      "candidateId": "cand_0c63c2a7c09f",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "stats-engine-upstream-dependency-chain-trace",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-12-03T06:32:13.057Z"
+    },
+    {
+      "candidateId": "cand_982218ae3162",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "query-timezone-offset-misalignment-check",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-12-03T06:32:21.819Z"
+    },
+    {
+      "candidateId": "cand_02217bb01466",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "lessons-store-write-ack-divergence-check",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-04T06:32:16.142Z"
+    },
+    {
+      "candidateId": "cand_6ca581bf4b21",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "shrinking-experiment-budget-governance-cap",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-04T06:32:40.773Z"
+    },
+    {
+      "candidateId": "cand_e1f9d72a5fdf",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "producer-consumer-contract-version-pin-audit",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-12-05T06:32:36.340Z"
+    },
+    {
+      "candidateId": "cand_41b356caeebe",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "resume-checkpoint-null-coalesce-default-audit",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-12-05T06:32:42.423Z"
+    },
+    {
+      "candidateId": "cand_efb777dd2a8c",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "corpus-seeding-population-history-check",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-12-06T06:32:30.048Z"
+    },
+    {
+      "candidateId": "cand_2871d434a403",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "preparse-raw-payload-length-capture",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-06T06:32:50.841Z"
+    },
+    {
+      "candidateId": "cand_692a565466e3",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "cross-loop-telemetry-correlation",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-07T06:32:41.695Z"
+    },
+    {
+      "candidateId": "cand_5f7f42dcab50",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "fixed-expiry-governance-pause",
+      "decision": "rejected",
+      "reason": "evaluation_incomplete",
+      "at": "2026-12-07T06:32:58.450Z"
+    },
+    {
+      "candidateId": "cand_0ad08c92e711",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "governance-pause-enforcement-audit",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-08T06:32:11.070Z"
+    },
+    {
+      "candidateId": "cand_97086bf94e4d",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "null-payload-cycle-output-standardization",
+      "decision": "invalid",
+      "reason": "no_edits",
+      "at": "2026-12-08T06:32:17.332Z"
+    },
+    {
+      "candidateId": "cand_8db5c4510991",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "orchestrator-ledger-cross-tabulation",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-09T06:32:04.175Z"
+    },
+    {
+      "candidateId": "cand_d55520376b84",
+      "parentRevision": "7ad2abc53aa0ea54b1e0e399354e6fb07890d57b",
+      "hypothesisKey": "hypothesis-generation-hard-stop",
+      "decision": "rejected",
+      "reason": "no_measurable_improvement",
+      "at": "2026-12-09T06:32:25.434Z"
     }
   ],
   "rejectedMemoryItems": [
     {
-      "at": "2026-09-12T06:34:29.234Z",
+      "at": "2026-12-05T06:32:42.425Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-12T06:34:29.234Z",
+      "at": "2026-12-05T06:32:42.425Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-12T06:34:29.234Z",
+      "at": "2026-12-05T06:32:42.425Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-12T06:34:29.234Z",
+      "at": "2026-12-06T06:33:52.509Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-13T06:34:31.113Z",
+      "at": "2026-12-06T06:33:52.509Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-13T06:34:31.113Z",
+      "at": "2026-12-06T06:33:52.509Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-13T06:34:31.113Z",
+      "at": "2026-12-06T06:33:52.509Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-13T06:34:31.113Z",
+      "at": "2026-12-07T06:34:51.488Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-13T06:34:31.113Z",
+      "at": "2026-12-07T06:34:51.488Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-14T06:34:50.659Z",
+      "at": "2026-12-07T06:34:51.488Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-14T06:34:50.659Z",
+      "at": "2026-12-07T06:34:51.488Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-14T06:34:50.659Z",
+      "at": "2026-12-07T06:34:51.488Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     },
     {
-      "at": "2026-09-14T06:34:50.659Z",
+      "at": "2026-12-08T06:33:18.635Z",
+      "field": "lessons",
+      "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
+    },
+    {
+      "at": "2026-12-08T06:33:18.635Z",
+      "field": "lessons",
+      "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
+    },
+    {
+      "at": "2026-12-08T06:33:18.635Z",
+      "field": "lessons",
+      "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
+    },
+    {
+      "at": "2026-12-08T06:33:18.635Z",
+      "field": "lessons",
+      "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
+    },
+    {
+      "at": "2026-12-09T06:34:25.629Z",
+      "field": "lessons",
+      "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
+    },
+    {
+      "at": "2026-12-09T06:34:25.629Z",
+      "field": "lessons",
+      "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
+    },
+    {
+      "at": "2026-12-09T06:34:25.629Z",
+      "field": "lessons",
+      "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
+    },
+    {
+      "at": "2026-12-09T06:34:25.629Z",
       "field": "lessons",
       "reason": "A lesson needs provenance with at least one run, incident, candidate or evaluation id."
     }
