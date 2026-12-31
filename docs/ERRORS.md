@@ -1,5 +1,16 @@
 # Implementation lessons
 
+## 2026-12-30: Shipping 0.18.2
+
+- Neither 0.18.2 nor the published 0.18.0 opened its panel in a fresh Windows Sandbox; both said "Sidelook needs WebView2".
+  The sandbox was wrong, not the app: its registry named WebView2 159.0.4402.55 while the only version on its disk was
+  159.0.4402.78. With `pv` (EdgeUpdate `Clients`) and `EBWebView` (`ClientState`) set to the version on disk, both opened in
+  13 seconds. Do that first in any sandbox test, and always run the published exe beside the new one.
+- Setting `WEBVIEW2_BROWSER_EXECUTABLE_FOLDER` in the sandbox changed nothing, because WebView2 ignores `WEBVIEW2_*` variables
+  in an elevated process and the sandbox user is elevated. That run looked like a failure and tested nothing.
+- `verify-desktop-content.mjs` could not have passed since 0.15.0 made the panel borderless: its last report was dated
+  2026-09-05. It is in the README's list and nobody noticed. Check the date on a report before trusting that its check runs.
+
 ## 2026-09-14: Defender ate the release the day it shipped
 
 - `Trojan:Win32/Sabsik.TE.A!ml`, ThreatID 2147780193, on `Sidelook-0.18.1-Windows-x64.exe`. Defender deleted the
