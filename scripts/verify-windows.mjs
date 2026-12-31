@@ -6,6 +6,7 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { subscriptionEnv } from '../lib/subscription.mjs';
 import { browserTools } from './browser.mjs';
+import { removeRunFolder } from './run-folders.mjs';
 if(process.platform!=='win32') throw new Error('Run this executable verification on Windows x64.');
 const {version}=JSON.parse(await readFile('package.json','utf8'));
 const build=resolve(`.artifacts/windows-${version}`);
@@ -64,3 +65,4 @@ try {
   } finally {await browser.close();}
   console.log('PASS: 20 assertions: packaged Computer controller compiles and starts disarmed with global hotkey; executable extraction; bundled Node/Codex with system-only PATH; explicit signed-out CLI status probe; desktop bootstrap denial, fragment removal, port-isolated session storage, rendered setup/preview and reload. Existing Windows account untouched; no model calls.');
 } finally {service.kill();}
+await removeRunFolder(clean);

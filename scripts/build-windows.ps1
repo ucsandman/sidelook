@@ -81,3 +81,5 @@ if ($LASTEXITCODE -ne 0) { throw 'Windows launcher compilation failed.' }
 $sidelookExeHash = (Get-FileHash -LiteralPath $sidelookExe -Algorithm SHA256).Hash.ToLowerInvariant()
 Set-Content -LiteralPath (Join-Path $sidelookBuild 'SHA256SUMS.txt') -Value "$sidelookExeHash  Sidelook-$sidelookVersion-Windows-x64.exe"
 Write-Output "PASS: packaged Sidelook $sidelookVersion, Node 24.15.0, Codex 0.153.4, WebView2 SDK $sidelookWebViewVersion. Executable bytes: $((Get-Item -LiteralPath $sidelookExe).Length)"
+# Only this run's two unpacked folders, and only now that the installer exists. A failed build stops above and keeps them.
+& node (Join-Path $PSScriptRoot 'run-folders.mjs') $sidelookPayload $sidelookWebView

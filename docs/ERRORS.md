@@ -1,5 +1,16 @@
 # Implementation lessons
 
+## 2026-12-30: Builds and checks filled the disk
+
+- One build plus its two Windows checks left about 1.7 GB in `.artifacts` every time, because nothing deleted the unpacked
+  payload, the WebView2 SDK folder or the test profiles. `scripts/run-folders.mjs` now removes the folders a run made, after it
+  passes. Its name list is the safety: a new kind of per-run folder has to be added there or it is refused.
+- `verify-desktop-content.mjs` is intermittent. On this day it failed 5 of 9 runs: three never saw the app page within 10
+  seconds of connecting (the one that printed its URL was still at `about:blank`), one timed out, and one could not focus its fixture window. The cause is not known. One red run
+  proves nothing about a change; print the page URLs before blaming the change.
+- That check and `verify-desktop-host.ps1` take over the real mouse. Ten launches in a row did it to the maintainer mid-work. Ask
+  before the first run, run once, and never loop them on a machine someone is using.
+
 ## 2026-12-30: Shipping 0.18.2
 
 - Neither 0.18.2 nor the published 0.18.0 opened its panel in a fresh Windows Sandbox; both said "Sidelook needs WebView2".

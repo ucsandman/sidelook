@@ -4,11 +4,12 @@ import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {resolve,join} from 'node:path';
 import net from 'node:net';
 import {browserTools} from './browser.mjs';
+import {removeRunFolder} from './run-folders.mjs';
 if(process.platform!=='win32')throw Error('This verifier requires Windows.');
 const {version}=JSON.parse(await readFile('package.json','utf8'));
 const probe=net.createServer();await new Promise((resolve,reject)=>{probe.once('error',reject);probe.listen(4317,'127.0.0.1',resolve);});await new Promise(resolve=>probe.close(resolve));
 const debug=net.createServer();await new Promise(resolve=>debug.listen(0,'127.0.0.1',resolve));const port=debug.address().port;await new Promise(resolve=>debug.close(resolve));
-const profile=resolve('.artifacts/native-content-'+Date.now());await mkdir(profile,{recursive:true});
+const profile=resolve('.artifacts/native-content-'+Date.now());await mkdir(profile);
 const powershell=join(process.env.SystemRoot,'System32/WindowsPowerShell/v1.0/powershell.exe');
 const fixtureSource=join(profile,'Fixture.cs'),fixtureExe=join(profile,'Fixture.exe');
 await writeFile(fixtureSource,`using System;using System.Drawing;using System.Windows.Forms;using System.Runtime.InteropServices;
@@ -102,3 +103,4 @@ $p=Get-Process -Id ${fixture.pid};$deadline=[DateTime]::UtcNow.AddSeconds(5);do{
   if(child.exitCode===null)await Promise.race([new Promise(resolve=>child.once('exit',resolve)),new Promise(resolve=>setTimeout(resolve,10000))]);
   if(child.exitCode===null)child.kill();
 }
+await removeRunFolder(profile);
