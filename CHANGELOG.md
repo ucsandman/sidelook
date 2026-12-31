@@ -1,13 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.18.2: every governed write follows one path
 
 - The site walks through the studio that shipped, not the one before it. Three of the four walkthrough steps were text stand-ins for a picture; each now carries a capture of the pane it describes, taken from the running studio by `npm run build:captures` with the recorded fixture and no inference: the reference pane with its viewfinder and the three sources, the direction pane with the frame riding as a chip, and the stage with the finished prototype, Source and Download and the versions deck. They are 2x files so the page scales them down instead of up. The builder section leads with the shape of the studio (a toolbar, the panes down the left, the prototype and the reply in the middle, the versions along the bottom, F6 between them, one column below 900 pixels).
 - verify-site checks each step's capture: the right file in the right panel, decoded, and its declared `width` and `height` equal to the file's real pixels. Two published images had been declaring sizes from files replaced two releases ago (`streaming.png` said 1440x1688 for a 1440x1001 image, `computer.png` 1360x1392 for a 620x1000 one), which reserves the wrong space and shifts the panel as it loads. Observed failing first on a deliberately wrong height.
 
-- These are site changes only. No application code changed, so the download stays pinned to the 0.18.0 executable rather than carrying a version of its own.
+- The two entries above are site changes. They were released as 0.18.1, which was pulled the day it came out, so this release carries them.
 
 - Agent mode: a governed write's status moves only along one table, `EFFECT_TRANSITIONS` in `lib/agent/lifecycle.mjs`, and `updateEffect` refuses any other edge (`ILLEGAL_EFFECT_TRANSITION`, with `current`, `requested` and `allowed`) before it writes anything, so a refund can never skip its claim or its receipt and a verified write is never demoted or resent. A Stop that landed after an approval and before the execution claim used to leave the refund `pending_approval` on a finished run, counted unresolved; it now ends `expired` (nothing ran) and the summary reads 0 unresolved, 1 expired. Every run snapshot gives each effect its `label` and `allowedNext`; the panel reads its words from `label` instead of keeping a copy. Contract: `docs/AGENT_MODE_IMPLEMENTATION.md` section 3.
+- The packaged desktop check allows for the studio's 8px window frame. It had compared the borderless panel's edge with the framed studio's since 0.15.0 and failed on a correctly pinned window.
 
 ## 0.18.0: Bench, the welded studio, and an agent that heals itself
 
