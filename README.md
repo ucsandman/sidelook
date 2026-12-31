@@ -90,20 +90,20 @@ The companion and studio use a ChatGPT or Claude subscription, or a local model 
 
 ## Getting started
 
-1. [Download Sidelook 0.18.0](https://github.com/ucsandman/sidelook/releases/download/v0.18.0/Sidelook-0.18.0-Windows-x64.exe). Check the file as described below before opening it. The local Agent demo runs from source.
+1. [Download Sidelook 0.18.2](https://github.com/ucsandman/sidelook/releases/download/v0.18.2/Sidelook-0.18.2-Windows-x64.exe). Check the file as described below before opening it. The local Agent demo runs from source.
 2. Settings opens by itself until you're signed in. Pick an OpenAI or Anthropic model and use the sign-in button. Codex ships inside. For Anthropic models, **Install official Claude Code** downloads and verifies Anthropic's runtime.
 3. Press a starter or type a question, then **↑**. **Screenshot** grabs the window you came from and shows it in the box before anything leaves; the button then reads **Send with screenshot**.
 4. For a prototype, press **Bench ↗** in the panel header to open the studio; it opens sized to your monitor and works down to 760x520. **Share window**, press **Use this frame** to put one still in the box, describe the product, and press **Build with frame**. The line under the box names what goes, including the selected version's source once you have one. For hands-off updates, **Live build** has its own permission dialog.
 
 **Ctrl+Shift+Space** brings the panel back. So does the desktop or Start menu shortcut. Closing the panel leaves Sidelook in the tray; **Quit Sidelook** from the tray menu stops the server.
 
-Windows 10/11 x64 only. Chrome or Edge for screen sharing. The download is about 164 MiB. **The exe is unsigned**, so expect the unknown-publisher prompt. The [release has a SHA-256 checksum](https://github.com/ucsandman/sidelook/releases/tag/v0.18.0) and the bundled Node and Codex are publisher-verified. [Install, update, remove](docs/WINDOWS.md).
+Windows 10/11 x64 only. Chrome or Edge for screen sharing. The download is about 164 MiB. **The exe is unsigned**, so expect the unknown-publisher prompt. The [release has a SHA-256 checksum](https://github.com/ucsandman/sidelook/releases/tag/v0.18.2) and the bundled Node and Codex are publisher-verified. [Install, update, remove](docs/WINDOWS.md).
 
 > **Verify the download.** The exe is unsigned, so check it against the published checksum before you run it:
 >
 > ```
-> certutil -hashfile Sidelook-0.18.0-Windows-x64.exe SHA256
-> ea7e7d73496697bb50e650035178f667910c3e889ea79c348c9568f3185c7949
+> certutil -hashfile Sidelook-0.18.2-Windows-x64.exe SHA256
+> d3e5e77616752001a2e1bad3332e14e36a75e77c7cfc4644160589b37be74e47
 > ```
 >
 > Windows Defender may flag the unsigned launcher. A matching checksum confirms that the bytes match the published asset. It cannot establish that the file is safe. If Windows blocks it, leave the protection in place. You can [run the demo from source](docs/PORTFOLIO_DEMO.md).
