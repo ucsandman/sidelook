@@ -1,15 +1,68 @@
-<div align="center">
-  <img src="public/mark.svg" width="72" height="72" alt="Sidelook">
-  <h1>sidelook</h1>
-  <p><strong>A desktop companion for Windows that runs on the ChatGPT or Claude subscription you already pay for, or on a local model in LM Studio or Ollama.</strong></p>
-  <p>a <a href="https://practicalsystems.io">Practical Systems</a> product</p>
-  <p><a href="https://github.com/ucsandman/sidelook/actions/workflows/ci.yml"><img src="https://github.com/ucsandman/sidelook/actions/workflows/ci.yml/badge.svg" alt="Windows and Linux checks"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2DD4A8" alt="MIT license"></a> <a href="https://github.com/ucsandman/sidelook/releases/latest"><img src="https://img.shields.io/github/v/release/ucsandman/sidelook" alt="Latest release"></a></p>
-  <p><a href="https://sidelook.practicalsystems.io/">Website</a> · <a href="https://github.com/ucsandman/sidelook/releases/download/v0.18.0/Sidelook-0.18.0-Windows-x64.exe">Download for Windows</a> · <a href="#getting-started">Get started</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
-</div>
+# Sidelook
 
-Sidelook sits in the corner of your screen. Hit **Ctrl+Shift+Space** and a small panel opens already knowing which window you were in, with three questions written for it. Pick one, look at the screenshot it took, press **Send with screenshot**. The panel is only as tall as what is in it and grows as you talk. Or hand it something bigger: turn a sketch into a working prototype in the studio, or let it drive a Windows app one approved click at a time. Pick any model in the catalog, OpenAI through ChatGPT, Anthropic through Claude, or a local model in LM Studio or Ollama, go. No API key, nothing metered.
+Sidelook is a Windows desktop companion from [Practical Systems](https://practicalsystems.io). **Agent mode** helps a support team take a cancellation from a Slack request to a refund, a CRM update and a confirmation email. [DashClaw](https://github.com/ucsandman/DashClaw) decides whether each write can run. Sidelook checks the result with the provider.
 
-It's experimental and built around how I work. Anthropic models can burn paid Claude usage credits. What your account can reach is up to your plan. The website is a walkthrough, the app is where the sign-in and generation actually happen.
+**What happens if HubSpot fails after Stripe has returned the money?** In the [two-minute demo](docs/PORTFOLIO_DEMO.md), you approve a $485 refund. Sidelook checks that the refund went through, retries just the failed CRM step, then verifies the email in Gmail's Sent folder.
+
+```sh
+npm ci
+npm run demo:agent
+```
+
+From a [source checkout](#run-from-source) with Node.js 24+, open the address printed in the terminal and press **Start**. The demo uses the real Agent runtime with a scripted model and fake services. No accounts, model download or Windows install required.
+
+[Case study](docs/PORTFOLIO.md) · [How it works](#how-agent-mode-stays-safe) · [Evaluation](#evaluation) · [Windows download](#getting-started) · [Website](https://sidelook.practicalsystems.io/)
+
+| Surface | What you can do |
+| --- | --- |
+| [Agent mode](#agent-mode) | Work across Slack, Stripe, HubSpot and Gmail with a record of each decision and result. |
+| [Companion chat](#what-it-does) | Press **Ctrl+Shift+Space** to ask about the window in front of you. |
+| [Studio](#live-build) | Turn a sketch or shared design window into a working prototype. |
+| [Computer mode](#computer-mode) | Drive one Windows app, one approved action at a time. |
+
+## How Agent mode stays safe
+
+1. **The model proposes one tool call at a time.** The runtime checks the arguments and evidence. Credentials stay on the server. The model gets a fixed set of tools with no shell or arbitrary HTTP access.
+2. **DashClaw can allow, hold for a person or block.** The approval card puts the request beside the customer, payment and policy reason. An allowed or approved write still needs an execution claim before the provider call.
+3. **A receipt is only the first step.** A separate read checks the result. For example, Sidelook looks up the refund by ID and checks its amount and status.
+4. **Recovery starts with what already happened.** A safe retry stays on the timeline. If the result is unclear, Sidelook records the uncertainty. **Continue** carries verified writes forward without repeating them and reconciles uncertain writes first.
+
+```mermaid
+flowchart TD
+    M[Model] -->|Structured tool call| T[Runtime checks tool and evidence]
+    T -->|Read| R[Provider lookup]
+    R -->|Observation| M
+    T -->|Proposed write| D{DashClaw}
+    D -->|Hold| H{Person reviews}
+    H -->|Approve| C[Claim execution]
+    D -->|Allow| C
+    C -->|Claim granted| W[Provider write]
+    W -->|Receipt or lost response| V[Read back from provider]
+    V -->|Verified or unresolved| L[Redacted run record]
+    D -->|Block| L
+    H -->|Reject or expire| L
+    L --> S[Timeline and summary]
+```
+
+[Tool registry](lib/agent/tools.mjs) · [Write and recovery logic](lib/agent/effects.mjs) · [Allowed state transitions](lib/agent/lifecycle.mjs) · [Run store](lib/agent/store.mjs) · [Detailed architecture](docs/HACKATHON_ARCHITECTURE.md)
+
+| Waiting for a person | After the CRM retry |
+| --- | --- |
+| ![Synthetic approval card with the Slack request and $485 payment](docs/images/agent-approval.png) | ![Synthetic run showing a recovered HubSpot update and verified Gmail message](docs/images/agent-recovery.png) |
+
+*One local run with fake providers and fake DashClaw. Three writes verified, one approval, zero duplicate side effects and zero unresolved writes.*
+
+## Evaluation
+
+`npm run eval:agent` runs the real Agent runtime against a scripted model, fake DashClaw and in-memory providers. The [scenarios](eval/scenarios.mjs) include rejected approvals, missing evidence, injected instructions in Slack, lost responses, restarts and Continue. A blocked or uncertain run can pass when that's the expected outcome.
+
+On December 29, 2026, **32 of 32 scenarios passed**. The harness counted zero duplicate writes, zero writes without a claim and zero unsupported success claims. These are fixture results. They measure the runtime's behavior under known conditions, not live model accuracy or provider uptime.
+
+`npm run verify:agent` passed **24 browser checks** using a scripted runtime, including Approve, Reject, Stop, Diagnostics and Continue. [How the harness scores a run](eval/README.md) · [Run the checks](#development-and-verification)
+
+## What it does
+
+The companion and studio use a ChatGPT or Claude subscription, or a local model in LM Studio or Ollama. Anthropic models can spend paid Claude usage credits. The [website](https://sidelook.practicalsystems.io/) is a walkthrough. Sign-in and generation happen in the app.
 
 <img src="docs/images/companion.png" width="360" alt="Sidelook panel: a header with the mark and Screen and mic off, a tile naming the window in front with its app, three starter lines, a one-line message box with a teal arrow, and the model name under it">
 
@@ -18,15 +71,6 @@ It's experimental and built around how I work. Anthropic models can burn paid Cl
 ![The studio open beside the panel, with a synthetic draft arriving](docs/images/streaming.png)
 
 *The studio during a build. This is the streaming check's synthetic draft, not a model reply; a real Fable build renders the same way.*
-
-## What it does
-
-| Surface | What it's for |
-| --- | --- |
-| Companion chat | Ask about the window in front of you and get a screenshot-grounded answer. |
-| Builder (the studio) | Turn a sketch or a shared design window into a working prototype. |
-| Computer mode | Drive one Windows app's accessible controls, one approved action at a time. |
-| Agent mode | Give Sidelook a business outcome across Slack, Stripe, HubSpot and Gmail; every write is governed by DashClaw. |
 
 **Why a ghost.** Sidelook is one node of the Practical Systems mark. Karpathy called these models ghosts, not animals: trained by imitating human documents, they see nothing until shown something. Sidelook is summoned, looks at what you show it, and goes. Its eyes follow your mouse; nothing else does.
 
@@ -46,7 +90,7 @@ It's experimental and built around how I work. Anthropic models can burn paid Cl
 
 ## Getting started
 
-1. [Download Sidelook 0.18.0](https://github.com/ucsandman/sidelook/releases/download/v0.18.0/Sidelook-0.18.0-Windows-x64.exe) and open it. No terminal, no Node, no admin.
+1. [Download Sidelook 0.18.0](https://github.com/ucsandman/sidelook/releases/download/v0.18.0/Sidelook-0.18.0-Windows-x64.exe). Check the file as described below before opening it. The local Agent demo runs from source.
 2. Settings opens by itself until you're signed in. Pick an OpenAI or Anthropic model and use the sign-in button. Codex ships inside. For Anthropic models, **Install official Claude Code** downloads and verifies Anthropic's runtime.
 3. Press a starter or type a question, then **↑**. **Screenshot** grabs the window you came from and shows it in the box before anything leaves; the button then reads **Send with screenshot**.
 4. For a prototype, press **Bench ↗** in the panel header to open the studio; it opens sized to your monitor and works down to 760x520. **Share window**, press **Use this frame** to put one still in the box, describe the product, and press **Build with frame**. The line under the box names what goes, including the selected version's source once you have one. For hands-off updates, **Live build** has its own permission dialog.
@@ -62,7 +106,7 @@ Windows 10/11 x64 only. Chrome or Edge for screen sharing. The download is about
 > ea7e7d73496697bb50e650035178f667910c3e889ea79c348c9568f3185c7949
 > ```
 >
-> If Windows Defender removes the download as a threat, that is a false positive on the unsigned self-extracting launcher, not a compromise. The bundled `node.exe` and `codex.exe` have their Authenticode signatures and publishers checked at build time, and the checksum above tells you the file is the one that was built. Code signing is the real fix and is not in place yet.
+> Windows Defender may flag the unsigned launcher. A matching checksum confirms that the bytes match the published asset. It cannot establish that the file is safe. If Windows blocks it, leave the protection in place. You can [run the demo from source](docs/PORTFOLIO_DEMO.md).
 
 The companion needs the Microsoft Edge WebView2 Runtime. Sidelook checks on launch and tells you where to get it if it's missing. Its WebView profile is separate from any browser profile you used with an older install, so old revisions don't show up on their own. Export the HTML from the old profile, then **Settings, Advanced, Import a saved HTML prototype**. Imports cap at 120,000 bytes and add a version when the 12-slot history has room.
 
@@ -124,7 +168,7 @@ evidence and proposing hypotheses run on their own regardless; candidate creatio
 generator model; only merging a candidate's branch, or any change to the DashClaw policy or the protected
 governance code, needs a person.
 
-[Set it up](docs/HACKATHON_SETUP.md) · [Watch the two-minute demo](docs/HACKATHON_DEMO.md).
+[Run the local demo](docs/PORTFOLIO_DEMO.md) · [Connect real accounts](docs/HACKATHON_SETUP.md) · [Configured-account walkthrough](docs/HACKATHON_DEMO.md)
 
 ## Models and speed
 
@@ -181,25 +225,38 @@ Open **http://127.0.0.1:4317**. One runtime dependency, the official DashClaw SD
 
 ## Development and verification
 
+[![Windows and Linux checks](https://github.com/ucsandman/sidelook/actions/workflows/ci.yml/badge.svg)](https://github.com/ucsandman/sidelook/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/license-MIT-2DD4A8)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/ucsandman/sidelook)](https://github.com/ucsandman/sidelook/releases/latest)
+
+Run `npm ci` first. The browser checks need Chrome and either Playwright or a global `@playwright/cli`. The state check reads the built website, so run `build:site` before it.
+
 ```sh
 npm test
 npm run lint
 npm run build
+npm run eval:agent
+npm run agent:regress
+npm run verify:agent
 npm run verify:assistant
 npm run verify:companion
+npm run build:site
 npm run verify:states
 npm run verify:computer
 npm run verify:recovery
 npm run verify:stream
 node scripts/verify-live.mjs
 node scripts/verify-models.mjs
-node scripts/verify-desktop-content.mjs
-npm run verify:mark
-npm run eval:agent
-npm run verify:agent
 ```
 
-Browser checks need Chrome plus Playwright or a global `@playwright/cli`. They use synthetic generation and don't touch your allowance. Live-provider checks are separate and do. `npm run lint` also checks that every served asset exists, every local reference is served, and nothing in `public/*.css` is set below 12px. `npm run verify:mark` (Windows; compiles the mark and the profile migration). CI runs install, tests, lint and build on Windows and Linux.
+The checks above use synthetic inference. `npm run verify:learn` separately exercises the [offline learning loop](agent-learning/README.md) in temporary Git worktrees. It keeps a candidate branch for review and never merges it.
+
+On Windows, `npm run verify:mark` compiles the mark and profile migration checks. For the native desktop check, quit Sidelook and use a clean desktop because the check exercises whole-screen capture. It needs a [packaged executable](docs/WINDOWS.md) matching the package version. `npm run build` checks the source only.
+
+```sh
+npm run build:windows
+node scripts/verify-desktop-content.mjs
+```
+
+Lint checks that every served asset exists, every local reference is served, and nothing in `public/*.css` is set below 12px. CI runs install, tests, lint and build on Windows and Linux.
 
 Prewritten prompts live in `public/chips.js`. The activity and sensor lines, the Send label, the studio's sharing sentence, the gate and the ledger live in `public/harness.js` and are unit-tested in `tests/harness.test.mjs`.
 

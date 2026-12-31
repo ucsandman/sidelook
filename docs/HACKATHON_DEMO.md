@@ -1,5 +1,7 @@
 # Agent mode: the two-minute demo
 
+**For a local demo with no accounts, use the [portfolio walkthrough](PORTFOLIO_DEMO.md).** The steps below use configured services and can make real changes.
+
 Setup: `docs/HACKATHON_SETUP.md`. Architecture: `docs/HACKATHON_ARCHITECTURE.md`. Reliability: `docs/HACKATHON_RELIABILITY.md`.
 
 ## Pre-demo checklist

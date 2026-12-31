@@ -273,3 +273,9 @@ The local path took four measured corrections, none guessable from the docs. (1)
 0.17.0 shipped: release commit e75254b on main and screen-on, test fix b80ccba after it; CI run 34045137424 passed on Windows and Linux. Release v0.17.0 is public with `Sidelook-0.17.0-Windows-x64.exe` (172,372,480 bytes) and its checksum; the anonymous download hash matched the build. Production deployment dpl_2cLNtjMK6xHxGhYTHqPgCqxTkLYm passed the site check; the parent products page was updated. Owed: the desktop hand checks in the release memory, the README screenshots, and one real local-model build in the studio (chat and compaction ran, a build did not).
 
 Retro: the proof was run against a toy instruction, and it passed for a reason the real prompt did not share. The one change: a transport proof uses the product's own captured system prompt, schema and stdin (the Assistant's `generate` monkeypatched to write them), never a stand-in, before the transport is called proven. Second: every timing claim about a local model names the card, the context, the offload share and whether the prefix cache was warm, because each one moved the answer by 3x or more.
+
+## 2026-12-29 Agent portfolio demo
+
+Scenario 13 worked through the real panel with a person deciding the simulated refund. Approve reached three verified writes and one recovered incident. Reject and Stop at the hold each executed zero writes.
+
+The old verification order failed on a clean checkout because the site and Windows package were absent. Keep the build prerequisites beside each check in the README. The site check passed after building the site. The native check reached a separate pinned-edge assertion with the published 0.18.0 binary.
