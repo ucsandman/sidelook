@@ -54,5 +54,6 @@ jobs:
           path: |
             .artifacts/windows-*/Sidelook-*-Windows-x64.exe
             .artifacts/windows-*/SHA256SUMS.txt
+          include-hidden-files: true # .artifacts starts with a dot; only the two files above are kept
           if-no-files-found: error
           retention-days: 14
