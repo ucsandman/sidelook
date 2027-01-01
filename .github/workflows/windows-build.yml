@@ -23,6 +23,10 @@ jobs:
     name: Build and verify the exe
     runs-on: windows-latest
     timeout-minutes: 30
+    defaults:
+      run:
+        # The default shell, PowerShell 7, hands its module path to the build's Windows PowerShell, which then loses Get-FileHash.
+        shell: cmd
     steps:
       - name: Check out source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
