@@ -66,7 +66,9 @@ $sidelookZip = Join-Path $sidelookBuild 'payload.zip'
 Compress-Archive -Path (Join-Path $sidelookPayload '*') -DestinationPath $sidelookZip -Force
 $sidelookHash = (Get-FileHash -LiteralPath $sidelookZip -Algorithm SHA256).Hash.ToLowerInvariant()
 $sidelookInfo = Join-Path $sidelookBuild 'BuildInfo.cs'
-Set-Content -LiteralPath $sidelookInfo -Value "internal static class BuildInfo { public const string Version = `"$sidelookVersion`"; public const string PayloadHash = `"$sidelookHash`"; }"
+# Windows shows these as the file's Details, and a signing service checks the product name and version.
+$sidelookDetails = @('Title("Sidelook")','Product("Sidelook")','Company("Practical Systems")','Copyright("Copyright (c) 2026 Wes Sander")',"FileVersion(`"$sidelookVersion`")","InformationalVersion(`"$sidelookVersion`")") | ForEach-Object { "[assembly: System.Reflection.Assembly$_]" }
+Set-Content -LiteralPath $sidelookInfo -Value ($sidelookDetails + "internal static class BuildInfo { public const string Version = `"$sidelookVersion`"; public const string PayloadHash = `"$sidelookHash`"; }")
 $sidelookExe = Join-Path $sidelookBuild "Sidelook-$sidelookVersion-Windows-x64.exe"
 $sidelookCompiler = Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
 # UI Automation and its Point type sit in the framework's WPF folder, which csc does not search by name.
@@ -78,6 +80,8 @@ $sidelookIcon = Join-Path $sidelookRoot 'desktop/sidelook.ico'
 if (-not (Test-Path -LiteralPath $sidelookIcon)) { throw 'desktop/sidelook.ico is missing. Run scripts/build-icon.ps1 first.' }
 & $sidelookCompiler /nologo /target:winexe /platform:x64 /optimize+ "/win32icon:$sidelookIcon" /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll /reference:System.Web.Extensions.dll /reference:Microsoft.CSharp.dll "/reference:$sidelookWpf/UIAutomationClient.dll" "/reference:$sidelookWpf/UIAutomationTypes.dll" "/reference:$sidelookWpf/WindowsBase.dll" "/reference:$sidelookWebViewCore" "/reference:$sidelookWebViewForms" "/resource:$sidelookZip,payload.zip" "/resource:$sidelookWebViewCore,Microsoft.Web.WebView2.Core.dll" "/resource:$sidelookWebViewForms,Microsoft.Web.WebView2.WinForms.dll" "/out:$sidelookExe" $sidelookSources $sidelookInfo
 if ($LASTEXITCODE -ne 0) { throw 'Windows launcher compilation failed.' }
+$sidelookFile = (Get-Item -LiteralPath $sidelookExe).VersionInfo
+if ($sidelookFile.ProductName -ne 'Sidelook' -or $sidelookFile.ProductVersion -ne $sidelookVersion) { throw 'The launcher is missing its product name or version.' }
 $sidelookExeHash = (Get-FileHash -LiteralPath $sidelookExe -Algorithm SHA256).Hash.ToLowerInvariant()
 Set-Content -LiteralPath (Join-Path $sidelookBuild 'SHA256SUMS.txt') -Value "$sidelookExeHash  Sidelook-$sidelookVersion-Windows-x64.exe"
 Write-Output "PASS: packaged Sidelook $sidelookVersion, Node 24.15.0, Codex 0.153.4, WebView2 SDK $sidelookWebViewVersion. Executable bytes: $((Get-Item -LiteralPath $sidelookExe).Length)"

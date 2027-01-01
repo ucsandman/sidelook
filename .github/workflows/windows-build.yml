@@ -1,0 +1,54 @@
+name: Windows build
+
+# Builds and checks the Windows exe on a GitHub machine. It publishes nothing: the token is read-only, and the exe
+# stays with the run as an artifact. Making a release is a separate step that a person takes.
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+  pull_request:
+    paths:
+      - .github/workflows/windows-build.yml
+      - scripts/build-windows.ps1
+      - scripts/verify-windows.mjs
+      - desktop/**
+      - package.json
+      - package-lock.json
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and verify the exe
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run build:windows
+      - name: Install the browser driver the package check uses
+        run: npm install --global @playwright/cli@0.1.27
+      - run: npm run verify:windows
+
+      # SIGNING GOES HERE. It isn't set up, so the exe below is unsigned.
+      # It needs an account, a key or token saved as a repository secret, and the maintainer's approval of each release.
+      # Sign .artifacts/windows-<version>/Sidelook-<version>-Windows-x64.exe, then write SHA256SUMS.txt again, because
+      # signing changes the file. Run it on tags only, never on a pull request.
+
+      - name: Keep the exe and its checksum with this run
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sidelook-windows-unsigned
+          path: |
+            .artifacts/windows-*/Sidelook-*-Windows-x64.exe
+            .artifacts/windows-*/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 14
