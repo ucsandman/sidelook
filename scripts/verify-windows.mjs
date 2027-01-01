@@ -20,7 +20,9 @@ const installed=join(env.LOCALAPPDATA,'Sidelook','versions',`${version}-${hash.s
 const node=join(installed,'runtime','node.exe');
 const transport=pathToFileURL(join(installed,'lib','subscription.mjs')).href;
 const nativeUrl=pathToFileURL(join(installed,'lib','computer.mjs')).href;
-const nativeStatus=JSON.parse(execFileSync(node,['--input-type=module','-e',`import {WindowsComputer} from ${JSON.stringify(nativeUrl)};const native=new WindowsComputer();try{console.log(JSON.stringify(await native.call({op:'status'})));}finally{native.close();}`],{env,encoding:'utf8',windowsHide:true}));
+// The app allows the controller 20 seconds. GitHub's machines took 18 to 25 to start it, so only they get longer.
+const controllerLimit=process.env.GITHUB_ACTIONS?90000:20000;
+const nativeStatus=JSON.parse(execFileSync(node,['--input-type=module','-e',`import {WindowsComputer} from ${JSON.stringify(nativeUrl)};const native=new WindowsComputer();try{console.log(JSON.stringify(await native.call({op:'status'},${controllerLimit})));}finally{native.close();}`],{env,encoding:'utf8',windowsHide:true}));
 assert.equal(nativeStatus.armed,false);assert.equal(nativeStatus.hotkey,true);
 const discovery=JSON.parse(execFileSync(node,['--input-type=module','-e',`import {codexCommand,subscriptionStatus} from ${JSON.stringify(transport)};console.log(JSON.stringify({cli:await codexCommand(),status:await subscriptionStatus()}))`],{env,encoding:'utf8',windowsHide:true}));
 assert.ok(discovery.cli.prefix[0].startsWith(join(installed,'runtime','node_modules')));
@@ -53,6 +55,8 @@ try {
     assert.equal(new URL(page.url()).hash,'');
     assert.equal((await page.context().cookies()).length,0,'No launch cookie may leak to another loopback port');
     assert.equal(await page.evaluate(()=>sessionStorage.getItem('sidelookLaunch')?.length),64);
+    // A computer that has never signed in opens Settings by itself, over the example's button.
+    if(await page.locator('#settings').evaluate(dialog=>dialog.open))await page.locator('#settings-close').click();
     await page.locator('#try-demo').click();
     await page.frameLocator('#preview').getByRole('textbox',{name:'Task title',exact:true}).fill('Packaged preview works');
     await page.frameLocator('#preview').getByRole('button',{name:'Add task',exact:true}).click();
