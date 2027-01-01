@@ -20,7 +20,7 @@ const installed=join(env.LOCALAPPDATA,'Sidelook','versions',`${version}-${hash.s
 const node=join(installed,'runtime','node.exe');
 const transport=pathToFileURL(join(installed,'lib','subscription.mjs')).href;
 const nativeUrl=pathToFileURL(join(installed,'lib','computer.mjs')).href;
-// The app allows the controller 20 seconds. GitHub's machines take 18 to 25 to compile and start it, so only they get longer.
+// The app allows the controller 20 seconds. GitHub's machines took 18 to 25 to start it, so only they get longer.
 const controllerLimit=process.env.GITHUB_ACTIONS?90000:20000;
 const nativeStatus=JSON.parse(execFileSync(node,['--input-type=module','-e',`import {WindowsComputer} from ${JSON.stringify(nativeUrl)};const native=new WindowsComputer();try{console.log(JSON.stringify(await native.call({op:'status'},${controllerLimit})));}finally{native.close();}`],{env,encoding:'utf8',windowsHide:true}));
 assert.equal(nativeStatus.armed,false);assert.equal(nativeStatus.hotkey,true);
