@@ -56,3 +56,27 @@ jobs:
             .artifacts/windows-*/SHA256SUMS.txt
           if-no-files-found: error
           retention-days: 14
+  diagnose:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: 24 }
+      - shell: bash
+        run: |
+          cat > diag.mjs <<'X'
+          import {WindowsComputer} from './lib/computer.mjs';
+          import {mkdtempSync,readFileSync,writeFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const go=async(label)=>{const c=new WindowsComputer(),t=Date.now();try{console.log(label,JSON.stringify(await c.call({op:'status'},150000)),Date.now()-t,'ms');}catch(e){console.log(label,'FAILED',e.message,Date.now()-t);}finally{c.close();}};
+          console.log(execFileSync('powershell.exe',['-NoProfile','-Command','$env:PSModulePath; [Environment]::GetEnvironmentVariable("PSModulePath","Machine")'],{encoding:'utf8',env:{SystemRoot:process.env.SystemRoot,PATH:process.env.PATH}}));
+          const real=process.env.LOCALAPPDATA;
+          process.env.LOCALAPPDATA=mkdtempSync('cold-');process.env.LOCALAPPDATA=process.cwd()+'/'+process.env.LOCALAPPDATA;
+          await go('empty profile'); await go('same profile again');
+          process.env.LOCALAPPDATA=real; await go('runner profile');
+          const p='scripts/computer.ps1';writeFileSync(p,'Import-Module Microsoft.PowerShell.Utility\n'+readFileSync(p,'utf8'));
+          process.env.LOCALAPPDATA=process.cwd()+'/'+mkdtempSync('cold-'); await go('empty profile, explicit import');
+          X
+          node diag.mjs
