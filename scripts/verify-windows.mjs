@@ -55,6 +55,8 @@ try {
     assert.equal(new URL(page.url()).hash,'');
     assert.equal((await page.context().cookies()).length,0,'No launch cookie may leak to another loopback port');
     assert.equal(await page.evaluate(()=>sessionStorage.getItem('sidelookLaunch')?.length),64);
+    // A computer that has never signed in opens Settings by itself, over the example's button.
+    if(await page.locator('#settings').evaluate(dialog=>dialog.open))await page.locator('#settings-close').click();
     await page.locator('#try-demo').click();
     await page.frameLocator('#preview').getByRole('textbox',{name:'Task title',exact:true}).fill('Packaged preview works');
     await page.frameLocator('#preview').getByRole('button',{name:'Add task',exact:true}).click();
